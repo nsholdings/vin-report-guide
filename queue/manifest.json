@@ -448,5 +448,35 @@
   "slug": "emissions-warranty-check.html",
   "title": "The federal emissions warranty on a used car",
   "desc": "Federal law covers certain emission control parts for years after the first sale, and EPA says it does not matter whether you bought the car new or used."
+ },
+ {
+  "slug": "repossessed-car-check.html",
+  "title": "Buying a repossessed car: what the title and records show",
+  "desc": "A repossession is not a title brand, but it changes who signs the title and who certifies the mileage. What to check before buying a repo."
+ },
+ {
+  "slug": "abandoned-vehicle-lien-sale.html",
+  "title": "Buying a car from an abandoned-vehicle or lien sale",
+  "desc": "Mechanic, storage and towing lien sales transfer title without the owner signing. What paperwork to demand and why these cars were left behind."
+ },
+ {
+  "slug": "off-highway-vehicle-check.html",
+  "title": "Checking a used ATV, side-by-side or snowmobile",
+  "desc": "Off-highway vehicles fall outside the national title database and outside NHTSA recalls. Which checks still work and where the records stop."
+ },
+ {
+  "slug": "low-speed-vehicle-check.html",
+  "title": "Buying a used golf cart or low-speed vehicle",
+  "desc": "A golf cart and a low-speed vehicle are different legal objects. The federal equipment list, the VIN requirement and what a state will actually title."
+ },
+ {
+  "slug": "diesel-emissions-delete-check.html",
+  "title": "Buying a used diesel truck with deleted emissions equipment",
+  "desc": "Removing a diesel particulate filter, EGR or SCR system violates the Clean Air Act. How to spot a deleted truck and what it costs the next owner."
+ },
+ {
+  "slug": "specially-constructed-vehicle-title.html",
+  "title": "Kit cars, replicas and state-assigned VINs",
+  "desc": "Specially constructed, reconstructed and replica vehicles are titled on a separate route with a state-assigned VIN. What the state checked and what it did not."
  }
 ]
