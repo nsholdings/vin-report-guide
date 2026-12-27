@@ -478,5 +478,25 @@
   "slug": "specially-constructed-vehicle-title.html",
   "title": "Kit cars, replicas and state-assigned VINs",
   "desc": "Specially constructed, reconstructed and replica vehicles are titled on a separate route with a state-assigned VIN. What the state checked and what it did not."
+ },
+ {
+  "slug": "nonrepairable-junk-certificate.html",
+  "title": "Non-repairable and junk certificates: cars that cannot come back",
+  "desc": "A non-repairable certificate is not a harsher salvage title. It is a document that can never become a registration, whatever the car looks like."
+ },
+ {
+  "slug": "selling-cars-with-open-recalls.html",
+  "title": "Can a dealer sell a used car with an open recall?",
+  "desc": "The federal limitation covers new vehicles and rental companies. What that leaves for used-car buyers, and the advertising rules that fill the gap."
+ },
+ {
+  "slug": "replaced-odometer-cluster.html",
+  "title": "When the instrument cluster was replaced: what the law requires",
+  "desc": "Federal law says a replaced odometer is reset to zero and a notice is fixed to the left door frame. What that means for a mileage claim you cannot verify."
+ },
+ {
+  "slug": "new-mexico-used-car-guide.html",
+  "title": "Buying a used car in New Mexico: what counts toward salvage",
+  "desc": "New Mexico excludes upgrades, medical costs and rentals from the repair figure, and lets an insurer's declaration settle the question on its own."
  }
 ]
